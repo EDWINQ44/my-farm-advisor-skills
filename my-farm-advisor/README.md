@@ -360,3 +360,15 @@ This skill is the main farm-specific intelligence layer. The rest of the reposit
 2. Open the matching area in [`INDEX.md`](INDEX.md).
 3. Follow the linked `GUIDE.md` or `AGENTS.md`.
 4. Keep outputs tied back to fields, source data, and reproducible methods.
+
+### Row crop intelligence dashboard
+
+From the repository root, install the dashboard dependencies and generate a portable grower-level HTML file in the runtime workspace.
+
+```bash
+python -m pip install -r my-farm-advisor/eda/row-crop-dashboard/requirements.txt
+python my-farm-advisor/eda/row-crop-dashboard/build.py --producer IA \
+  --output "${DATA_PIPELINE_DATA_ROOT:?Set the runtime root}/data-pipeline/growers/ia-story-grower/derived/row-crop-dashboard/index.html"
+```
+
+Open the resulting HTML in a browser. It includes its own Plotly runtime and reviewed map and imagery. See the [dashboard guide](eda/row-crop-dashboard/README.md) for inputs and grower selection.

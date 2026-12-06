@@ -9,3 +9,4 @@ Open these guides when analyzing agricultural datasets, comparing conditions, or
 - [Visualize Guide](eda-visualize/GUIDE.md) - charts, plots, and dashboards
 - [Farm Comparison Guide](eda-farm-comparison/GUIDE.md) - cross-producer field, climate, CDL, and static boundary comparison
 - [Field-season storyline](field-season-storyline/SKILL.md) — field-year NDVI, daily weather and GDD dashboard.
+- [Row crop dashboard](row-crop-dashboard/SKILL.md) — per-grower field inventory, crop sequence, climate and satellite evidence.
